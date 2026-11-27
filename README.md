@@ -1,6 +1,7 @@
 # new-dots
+# WARNING: THIS IS OLD I HAVENT UPDATED IT IN A WHILE ! #
 
-these are my personal stuff so if you want to use make changes accordingly (e.g username)
+these are my personal stuff so if you want to use make changes accordingly (e.g username) 
 
 DE/WM: Hyprland
 
